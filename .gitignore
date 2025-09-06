@@ -1,0 +1,15 @@
+# Ignore Eclipse project files
+.classpath
+.project
+.settings/
+
+# Ignore build outputs
+bin/
+target/
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
+
+# Keep only src/ for commits
+!src/
